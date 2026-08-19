@@ -1,0 +1,6 @@
+{
+  "name": "MahVPN",
+  "description": "Private. Fast. Yours. Premium VPN application architecture and UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
